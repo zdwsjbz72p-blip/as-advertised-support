@@ -1,0 +1,12 @@
+{
+  "names": [],
+  "vote": {
+    "title": "Which game should we build next?",
+    "options": [
+      { "id": "park", "name": "Parking Jam", "desc": "Slide cars out of a packed lot in the right order." },
+      { "id": "sort", "name": "Water Sort", "desc": "Pour colors between tubes until each one is a single color." },
+      { "id": "bridge", "name": "Bridge Race", "desc": "Grab bricks, build your bridge and beat the other runners up the hill." }
+    ],
+    "results": {}
+  }
+}
